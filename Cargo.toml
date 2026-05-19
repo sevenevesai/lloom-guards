@@ -1,0 +1,16 @@
+[package]
+name = "lloom-guards"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "Defensive guards for desktop apps: path-traversal protection, size limits, and Claude Code headless sandboxing helpers."
+repository = "https://github.com/sevenevesai/lloom-guards"
+homepage = "https://lloom.app"
+readme = "README.md"
+keywords = ["security", "sandbox", "path-traversal", "tauri", "claude-code"]
+categories = ["filesystem"]
+
+[dependencies]
+
+[dev-dependencies]
+tempfile = "3"
