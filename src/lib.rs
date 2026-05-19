@@ -1,4 +1,4 @@
-//! Defensive guards extracted from the [Lloom](https://lloom.app) Tauri app.
+//! Defensive guards extracted from a Tauri desktop app.
 //!
 //! Three small modules, all `pub`:
 //!

@@ -3,9 +3,9 @@
 [<img alt="github" src="https://img.shields.io/badge/github-sevenevesai/lloom--guards-8da0cb?style=for-the-badge&labelColor=555555&logo=github" height="20">](https://github.com/sevenevesai/lloom-guards)
 [<img alt="crates.io" src="https://img.shields.io/crates/v/lloom-guards.svg?style=for-the-badge&color=fc8d62&logo=rust" height="20">](https://crates.io/crates/lloom-guards)
 
-Three small, reviewable guards extracted from the [Lloom](https://lloom.app)
-Tauri app: path-traversal protection, file-size limits, and a
-disallow-every-tool list for sandboxing headless
+Three small, reviewable guards extracted from a Tauri desktop app:
+path-traversal protection, file-size limits, and a disallow-every-tool
+list for sandboxing headless
 [Claude Code](https://claude.com/claude-code) invocations. No network, no
 subprocess, no `unsafe`. The only I/O is `std::fs::canonicalize` inside the
 path validators.
